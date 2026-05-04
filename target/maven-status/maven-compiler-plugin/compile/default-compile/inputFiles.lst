@@ -1,0 +1,11 @@
+/Users/priyahariharan/Documents/Learnings/Java Workspaces/order-service/src/main/java/com/priya/orderservice/OrderServiceApplication.java
+/Users/priyahariharan/Documents/Learnings/Java Workspaces/order-service/src/main/java/com/priya/orderservice/domain/Order.java
+/Users/priyahariharan/Documents/Learnings/Java Workspaces/order-service/src/main/java/com/priya/orderservice/domain/OrderItem.java
+/Users/priyahariharan/Documents/Learnings/Java Workspaces/order-service/src/main/java/com/priya/orderservice/domain/OrderStatus.java
+/Users/priyahariharan/Documents/Learnings/Java Workspaces/order-service/src/main/java/com/priya/orderservice/domain/OutboxEvent.java
+/Users/priyahariharan/Documents/Learnings/Java Workspaces/order-service/src/main/java/com/priya/orderservice/repository/OrderRepository.java
+/Users/priyahariharan/Documents/Learnings/Java Workspaces/order-service/src/main/java/com/priya/orderservice/repository/OutboxEventRepository.java
+/Users/priyahariharan/Documents/Learnings/Java Workspaces/order-service/src/main/java/com/priya/orderservice/web/OrderController.java
+/Users/priyahariharan/Documents/Learnings/Java Workspaces/order-service/src/main/java/com/priya/orderservice/web/dto/CreateOrderRequest.java
+/Users/priyahariharan/Documents/Learnings/Java Workspaces/order-service/src/main/java/com/priya/orderservice/web/dto/OrderPlacedEvent.java
+/Users/priyahariharan/Documents/Learnings/Java Workspaces/order-service/src/main/java/com/priya/orderservice/web/dto/OrderResponse.java

@@ -1,0 +1,14 @@
+com/priya/orderservice/domain/OutboxEvent.class
+com/priya/orderservice/domain/OrderStatus.class
+com/priya/orderservice/web/dto/OrderPlacedEvent$Item.class
+com/priya/orderservice/web/dto/OrderPlacedEvent.class
+com/priya/orderservice/web/dto/CreateOrderRequest$OrderItemRequest.class
+com/priya/orderservice/web/dto/OrderResponse.class
+com/priya/orderservice/web/dto/CreateOrderRequest.class
+com/priya/orderservice/repository/OrderRepository.class
+com/priya/orderservice/repository/OutboxEventRepository.class
+com/priya/orderservice/web/dto/OrderResponse$Item.class
+com/priya/orderservice/domain/OrderItem.class
+com/priya/orderservice/OrderServiceApplication.class
+com/priya/orderservice/web/OrderController.class
+com/priya/orderservice/domain/Order.class
